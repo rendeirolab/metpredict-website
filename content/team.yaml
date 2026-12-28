@@ -22,8 +22,6 @@ team:
       members:
         - name: "André Rendeiro"
           role: "Principal Investigator"
-        - name: "Yimin Zheng"
-          role: "Postdoc"
     bago_horvath_lab:
       lab_name: "Bagó-Horváth Lab"
       institution: "Clinical Institute of Pathology, Medical University of Vienna"
@@ -47,3 +45,9 @@ team:
           role: "Master's student"
         - name: "Patrick Wagner"
           role: "PhD candidate"
+    rendeiro_lab:
+      lab_name: "Rendeiro Lab"
+      institution: "CeMM Research Center for Molecular Medicine of the Austrian Academy of Sciences"
+      members:
+        - name: "Yimin Zheng"
+          role: "Postdoc"
